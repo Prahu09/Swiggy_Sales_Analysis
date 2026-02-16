@@ -65,12 +65,12 @@ Market Researchers
 
 Data Analyst portfolio projects
 
-📂 Files
-Swiggy_Sales_Analytics.ipynb – Jupyter Notebook with full Python code and visualizations.
-
-swiggy_data.xlsx – Raw dataset used for analysis.
-
-README.md – Project documentation.
+📂 Project Structure
+├── images/                   # Folder containing dashboard screenshots
+├── Swiggy_Sales_Analytics.ipynb   # Main analysis notebook
+├── data/swiggy_data.xlsx          # Raw dataset (Sample)
+├── requirements.txt          # Required Python libraries
+└── README.md                 # Project documentation
 
 🙌 Author
 Prasanthi Sreeja Aspiring Data Analyst
