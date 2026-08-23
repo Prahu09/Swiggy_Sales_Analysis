@@ -54,6 +54,14 @@ Matplotlib & Seaborn – Statistical data visualization
 
 Plotly Express – Creating interactive charts and graphs
 
+## Power BI Dashboard
+
+![Dashboard Preview](images/dashboard_preview.png)
+
+An interactive Power BI dashboard built on the same dataset, connected directly to PostgreSQL. Includes KPI cards, monthly/daily/quarterly trend analysis, veg vs non-veg sales split, and regional breakdowns by state and city.
+
+📁 [Download the .pbix file](dashboard/SwiggyDashboard.pbix)
+
 📈 Use Case
 Ideal for:
 
